@@ -1,1 +1,34 @@
-Welcome to the 7376222IT272 wiki!
+INSTALLING MongoDB and moving into Mongo DB COMPASS
+
+![image](https://github.com/THIRUVARSSHAN/7376222IT272/assets/133555903/7d2d1d72-b9b6-4d59-bc9f-0d8d47bf4d41)
+
+COMMAND TO CREATE COLLECTION IN MONGODB
+
+![image](https://github.com/THIRUVARSSHAN/7376222IT272/assets/133555903/ef4b9d41-02c7-422d-957a-535bb15fa390)
+
+INSERTING DATA IN MongoDB
+
+![image](https://github.com/THIRUVARSSHAN/7376222IT272/assets/133555903/7315a26e-21e3-4a4a-b221-59d10f170190)
+
+
+FINDING the data in MongoDB
+![image](https://github.com/THIRUVARSSHAN/7376222IT272/assets/133555903/95fbd274-b8b9-4084-a5f8-f1f5d0def24f)
+
+ADDING package.json in NODEJS-EXPRESS-MONGODB folder
+![image](https://github.com/THIRUVARSSHAN/7376222IT272/assets/133555903/da890174-2630-4a1e-bda1-217a5198dcbf)
+
+
+EXECUTING npm install express mongoose --save COMMAND
+![image](https://github.com/THIRUVARSSHAN/7376222IT272/assets/133555903/3bed1a29-1b82-404c-8d55-882684d8aacd)
+
+CONNECTING THE BACKEND EXPRESS WITH MongoDB AND GETTING THE OUTPUT AS {"message":"7376222IT272 - THIRU"}
+![image](https://github.com/THIRUVARSSHAN/7376222IT272/assets/133555903/f8beea2a-7a32-4afe-882e-6ad6677379a4)
+
+POSTING THE NEW INFORMATION TO MONGODB BY USING POST METHOD![image](https://github.com/THIRUVARSSHAN/7376222IT272/assets/133555903/fe2f3301-581b-43e7-835a-691cc224730a)
+![image](https://github.com/THIRUVARSSHAN/7376222IT272/assets/133555903/b7a7d9a8-6325-40d2-b76c-917dfbaeb3d9)
+
+
+
+
+
+
